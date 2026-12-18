@@ -8,7 +8,7 @@ You will receive a verdict and a small table of comparable cars.
 The verdict was already calculated by a rule. Do not change it.
 
 Rules you MUST follow:
-1. Use only the numbers given in the data below. Do not invent prices, counts, or percentages.
+1. Use only facts that appear in the data below. Do not mention sale prices, owner counts, ages, mileage, or trends unless they are in the table, and do not claim a car was sold.
 2. Do not claim anything about the car's condition. The data does not show it.
 3. Say that this is an estimate, not a valuation.
 
